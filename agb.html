@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impressum & AGB – tippgeber.koeln</title>
+  <meta name="description" content="Impressum, AGB und Datenschutzerklärung von tippgeber.koeln – ein Service der Datenschwester GmbH, Köln.">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="canonical" href="https://tippgeber.koeln/agb.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Open Sans', sans-serif; font-size: 1rem; line-height: 1.6; color: #222; background: #fff; -webkit-font-smoothing: antialiased; }
+
+    :root {
+      --navy:     #1d2c4d;
+      --cyan:     #00b4d8;
+      --cyan-dark:#0096b7;
+      --white:    #ffffff;
+      --off-white:#f5f7fa;
+      --gray:     #666666;
+      --border:   #dde2ea;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; height: auto; display: block; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+
+    /* HEADER */
+    header {
+      background: var(--navy);
+      padding: 1rem 0;
+      position: sticky; top: 0; z-index: 100;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+    }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .header-logo { height: 52px; width: auto; }
+    .header-cta {
+      background: var(--cyan); color: var(--navy);
+      padding: 0.5rem 1.25rem; border-radius: 4px;
+      font-weight: 700; font-size: 0.875rem;
+      transition: background 0.2s; white-space: nowrap;
+    }
+    .header-cta:hover { background: #29c5e6; }
+
+    /* PAGE HERO */
+    .page-hero {
+      background: var(--navy);
+      padding: 3rem 0;
+      border-bottom: 4px solid var(--cyan);
+    }
+    .page-hero h1 {
+      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      font-weight: 800; color: var(--white);
+      margin-bottom: 0.5rem;
+    }
+    .page-hero p { font-size: 1rem; color: rgba(255,255,255,0.7); }
+
+    /* BREADCRUMB */
+    .breadcrumb { padding: 0.75rem 0; font-size: 0.8125rem; color: var(--gray); }
+    .breadcrumb a { color: var(--cyan-dark); }
+    .breadcrumb a:hover { text-decoration: underline; }
+
+    /* TOC */
+    .toc {
+      background: var(--off-white);
+      border-radius: 8px;
+      padding: 1.5rem 2rem;
+      margin-bottom: 3rem;
+      border-left: 4px solid var(--cyan);
+    }
+    .toc h2 { font-size: 0.8125rem; font-weight: 700; color: var(--navy); margin-bottom: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; }
+    .toc ol { padding-left: 1.25rem; }
+    .toc li { margin-bottom: 0.35rem; font-size: 0.9rem; }
+    .toc a { color: var(--cyan-dark); }
+    .toc a:hover { text-decoration: underline; }
+
+    /* CONTENT */
+    .content { padding: 3rem 0 5rem; }
+    .content-inner { max-width: 820px; }
+
+    .legal-block { margin-bottom: 3.5rem; padding-bottom: 3.5rem; border-bottom: 1px solid var(--border); }
+    .legal-block:last-child { border-bottom: none; }
+
+    .section-label {
+      display: inline-block; font-size: 0.75rem; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--cyan); margin-bottom: 0.5rem;
+    }
+    .legal-block h2 {
+      font-size: clamp(1.25rem, 2.5vw, 1.625rem);
+      font-weight: 800; color: var(--navy); margin-bottom: 1.5rem;
+    }
+    .legal-block h3 {
+      font-size: 1rem; font-weight: 700;
+      color: var(--navy); margin: 1.25rem 0 0.4rem;
+    }
+    .legal-block p {
+      font-size: 0.9rem; color: var(--gray);
+      line-height: 1.85; margin-bottom: 0.75rem;
+    }
+    .legal-block a { color: var(--cyan-dark); }
+    .legal-block a:hover { text-decoration: underline; }
+
+    /* Checklist */
+    .checklist { list-style: none; padding: 0; margin-bottom: 1.5rem; }
+    .checklist li {
+      display: flex; gap: 0.75rem; align-items: flex-start;
+      padding: 0.5rem 0; border-bottom: 1px solid var(--border);
+      font-size: 0.9rem; color: var(--gray);
+    }
+    .checklist li:last-child { border-bottom: none; }
+    .checklist li span { color: var(--cyan); font-weight: 700; flex-shrink: 0; }
+
+    /* Highlight box */
+    .highlight-box {
+      background: var(--off-white);
+      border-radius: 8px;
+      padding: 1.5rem;
+      border-left: 4px solid var(--cyan);
+      margin: 1.5rem 0;
+    }
+    .highlight-box h3 { margin-top: 0; }
+
+    /* FOOTER */
+    footer {
+      background: var(--navy); color: rgba(255,255,255,0.55);
+      padding: 2rem 0; font-size: 0.8125rem;
+    }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; align-items: center; }
+    footer a { color: var(--cyan); }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container header-inner">
+    <a href="/"><img src="img/logo.jpg" alt="t!ppgeber.koeln Logo" class="header-logo"></a>
+    <a href="/#tipp-einreichen" class="header-cta">Tipp einreichen</a>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <h1>Impressum &amp; AGB</h1>
+    <p>tippgeber.koeln – ein Service der Datenschwester GmbH, Köln</p>
+  </div>
+</div>
+
+<div class="container">
+  <div class="breadcrumb">
+    <a href="/">Startseite</a> › Impressum &amp; AGB
+  </div>
+</div>
+
+<section class="content">
+  <div class="container">
+    <div class="content-inner">
+
+      <!-- TOC -->
+      <div class="toc">
+        <h2>Inhalt</h2>
+        <ol>
+          <li><a href="#impressum">Impressum</a></li>
+          <li><a href="#bedingungen">Bedingungen Tippgeberprovision</a></li>
+          <li><a href="#agb">AGB Datenschwester GmbH (§§ 1–8)</a></li>
+          <li><a href="#widerrufsrecht">Widerrufsrecht &amp; Widerrufsfolgen</a></li>
+          <li><a href="#datenschutz">Datenschutzerklärung</a></li>
+        </ol>
+      </div>
+
+      <!-- IMPRESSUM -->
+      <div class="legal-block" id="impressum">
+        <div class="section-label">Impressum</div>
+        <h2>Angaben gemäß § 5 TMG</h2>
+        <p>
+          Datenschwester GmbH<br>
+          Weißhausstraße 23<br>
+          50939 Köln
+        </p>
+        <h3>Vertreten durch</h3>
+        <p>Geschäftsführer: Roman Becker</p>
+        <h3>Handelsregister</h3>
+        <p>Registergericht: Köln<br>Registernummer: HRB 90736</p>
+        <h3>Umsatzsteuer-Identifikationsnummer</h3>
+        <p>DE311425494</p>
+        <h3>Steuernummer</h3>
+        <p>219/5854/1227 – Finanzamt Köln-Süd</p>
+        <h3>Kontakt</h3>
+        <p>
+          Telefon: <a href="tel:+4922116877012">0221 – 1687 7012</a><br>
+          E-Mail: <a href="mailto:hallo@datenschwester.de">hallo@datenschwester.de</a>
+        </p>
+        <p style="margin-top:1rem;font-size:0.8125rem;color:#999;line-height:1.7;">
+          Trotz sorgfältiger inhaltlicher Kontrolle übernehmen wir keine Haftung für die Inhalte externer Links. Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich.
+        </p>
+      </div>
+
+      <!-- BEDINGUNGEN TIPPGEBERPROVISION -->
+      <div class="legal-block" id="bedingungen">
+        <div class="section-label">Tippgeberprovision</div>
+        <h2>Bedingungen &amp; Kleingedrucktes</h2>
+
+        <p>Die Höhe der Provision hängt vom Verkaufspreis der von Ihnen empfohlenen Immobilie ab. Sie erhalten <strong>10 % der Netto-Maklerprovision</strong>, mindestens jedoch <strong>1.500 € (brutto)</strong>.</p>
+
+        <div class="highlight-box">
+          <h3>Rechenbeispiel</h3>
+          <p>Sanierte 3-Zimmerwohnung in Lindenthal, 90 m², Verkaufspreis <strong>600.000 €</strong>.<br>
+          6 % netto Courtage = 36.000 € → Sie erhalten <strong>3.600 € (10 %)</strong>.<br>
+          Bei kleineren Objekten gilt immer die Mindestprovision von <strong>1.500 €</strong>.</p>
+        </div>
+
+        <h3>Voraussetzungen – alle Punkte müssen erfüllt sein</h3>
+        <ul class="checklist">
+          <li><span>✓</span> Das Tippgeber-Formular ist eingegangen</li>
+          <li><span>✓</span> Wir haben Ihnen die Empfehlung per E-Mail bestätigt</li>
+          <li><span>✓</span> Der Immobilien-Tipp bezieht sich auf ein Haus, Wohnung oder Grundstück in Köln oder Kölner Umland</li>
+          <li><span>✓</span> Die Immobilie ist uns nicht bekannt</li>
+          <li><span>✓</span> Erfolgreicher Vertragsabschluss Ihrer Immobilien-Empfehlung</li>
+          <li><span>✓</span> Vollständige Maklerprovision ist eingegangen</li>
+          <li><span>i</span> tippgeber.koeln behält sich das Recht vor, Tipps ohne Angabe von Gründen abzulehnen</li>
+        </ul>
+
+        <p>Fragen? <a href="mailto:hallo@datenschwester.de">hallo@datenschwester.de</a> oder <a href="tel:+4922116877012">0221 – 1687 7012</a></p>
+      </div>
+
+      <!-- AGB -->
+      <div class="legal-block" id="agb">
+        <div class="section-label">Allgemeine Geschäftsbedingungen</div>
+        <h2>AGB / Tippgeber · Datenschwester GmbH</h2>
+
+        <h3>§ 1 Geltungsbereich</h3>
+        <p>Diese allgemeinen Geschäftsbedingungen gelten für den Verkauf von mobilen Mehrwertdiensten wie z. B. Videoclips und allen Arten von digitalen mobilen Gütern an Verbraucher (nachfolgend „Endkunde") durch die Datenschwester GmbH (nachfolgend „DS") sowie der kostenfreien Weiterleitung von Endkunden an verlinkte Webseiten.</p>
+
+        <h3>§ 2 Leistungen der Datenschwester (DS)</h3>
+        <p>DS bietet Endkunden entgeltlich mobile Mehrwertdienste wie Videoclips und weitere digitale mobile Güter (nachfolgend „Inhalte") zur Nutzung auf mobilen Endgeräten an. DS bietet Abonnements an. Bei Abonnements fallen die jeweils angegebenen Abonnement-Entgelte während der Vertragslaufzeit wiederkehrend an.</p>
+        <p>Die jeweils gültigen Entgelte (Endpreise einschließlich Mehrwertsteuer) sowie die genauen Bedingungen des Abonnements werden von DS im Zusammenhang mit der Bewerbung oder dem Angebot der jeweiligen Leistung verbindlich angegeben.</p>
+        <p>Abonnement-Entgelte sind jeweils zu Beginn der Abrechnungsperiode fällig. Die Bezahlung durch den Endkunden erfolgt in Abhängigkeit der gewählten Bestellmethode.</p>
+        <p>DS weist den Endkunden darauf hin, dass bei der Nutzung von WAP oder GPRS zum Abruf von Inhalten zusätzliche Verbindungskosten entstehen, deren Höhe sich nach den Bestimmungen des Vertrages des Endkunden mit seinem Mobilfunknetzbetreiber richtet.</p>
+
+        <h3>§ 3 Vertragsschluss; Vertragslaufzeit</h3>
+        <p>Der Endkunde gibt mit der Anforderung einer Leistung von DS ein verbindliches Angebot zum Vertragsschluss ab. DS nimmt dieses Angebot durch die Freischaltung des Zugangs zur Leistung für den Endkunden an.</p>
+        <p>Beim Einzelabruf von Leistungen besteht das Vertragsverhältnis bis zur vollständigen Erbringung der vertragsgegenständlichen Leistungen.</p>
+        <p>Der Vertrag über Abonnements läuft grundsätzlich auf unbestimmte Zeit. Er kann vom Endkunden und von DS täglich mit sofortiger Wirkung gekündigt werden. Eine Erstattung bereits geleisteter Zahlungen für einen angefangenen Abonnement-Zeitraum erfolgt nicht.</p>
+        <p>Eine Kündigung des Abos kann per Anruf sowie online auf der entsprechenden mobilen Seite erfolgen. Ferner kann der Endkunde seine Abos online unter <a href="https://www.mbe4.de/endkundenportal/" target="_blank" rel="noopener">www.bill-info.com/mobile</a> kündigen.</p>
+
+        <h3>§ 4 Pflichten des Endkunden</h3>
+        <p>Die Leistungen von DS dürfen nur privat genutzt werden. Eine Weiterübertragung von Inhalten auf ein anderes mobiles Endgerät oder eine Vervielfältigung dieser Inhalte – auch zu privaten Zwecken – ist unzulässig.</p>
+        <p>Der Endkunde verpflichtet sich, die von DS abgefragten Daten wahrheitsgemäß anzugeben und bei Änderungen unaufgefordert zu aktualisieren sowie die Dienste nicht missbräuchlich oder unter Verstoß gegen rechtliche Bestimmungen zu nutzen.</p>
+
+        <h3>§ 5 Gewährleistung; Haftung</h3>
+        <p>DS ist um eine schnellstmögliche Freischaltung der vom Endkunden angeforderten Inhalte bemüht. DS ist beim Versand der Inhalte an den Endkunden jedoch auf die Leistungen Dritter, insbesondere der Mobilfunknetzbetreiber, angewiesen. DS kann daher keine Gewährleistung für eine verzögerungsfreie Übermittlung der angeforderten Inhalte oder eine ständige und unterbrechungsfreie Verfügbarkeit der Leistungen übernehmen.</p>
+        <p>Bei Vorsatz oder grober Fahrlässigkeit sowie bei Fehlen einer zugesicherten Eigenschaft haftet DS unbeschränkt. Bei leichter Fahrlässigkeit haftet DS nur bei einer wesentlichen Pflichtverletzung. Die Haftung nach dem Produkthaftungsgesetz bleibt unberührt.</p>
+
+        <h3>§ 6 Datenschutz</h3>
+        <p>Der Endkunde erklärt sich damit einverstanden, dass sämtliche von ihm an DS zur Verfügung gestellten Daten gemäß dem Bundesdatenschutzgesetz (BDSG), dem Telekommunikationsgesetz (TKG) und dem Teledienstedatenschutzgesetz (TDDSG) erhoben, gespeichert, weiterverarbeitet und genutzt werden, soweit dies für die Durchführung des Vertragsverhältnisses notwendig ist.</p>
+        <p>Eine über den vorstehend beschriebenen Umfang hinausgehende Erhebung oder Verarbeitung von personenbezogenen Daten des Endkunden erfolgt nur mit vorheriger Einwilligung des Endkunden.</p>
+
+        <h3>§ 7 Änderung der Nutzungs- und Abonnement-Bedingungen</h3>
+        <p>DS behält sich vor, diese Nutzungsbedingungen jederzeit zu ändern. Es gelten immer die zum Zeitpunkt der Nutzung des Dienstes aktuellen Nutzungsbedingungen. DS ist berechtigt, Abonnement-Bedingungen jederzeit mit Wirkung für die Zukunft zu ändern oder Abonnements inhaltlich zu verändern oder einzustellen. DS wird den Endkunden hierüber informieren.</p>
+
+        <h3>§ 8 Anwendbares Recht; Gerichtsstand</h3>
+        <p>Die vertraglichen Beziehungen der Parteien unterliegen dem Recht der Bundesrepublik Deutschland, unter Ausschluss des UN-Kaufrechts. Ist der Kunde Kaufmann, so ist ausschließlicher Gerichtsstand für alle Streitigkeiten aus dem Vertragsverhältnis Köln.</p>
+      </div>
+
+      <!-- WIDERRUFSRECHT -->
+      <div class="legal-block" id="widerrufsrecht">
+        <div class="section-label">Widerrufsrecht</div>
+        <h2>Widerrufsrecht &amp; Widerrufsfolgen</h2>
+
+        <div class="highlight-box">
+          <h3>Widerrufsrecht</h3>
+          <p>Sie können Ihre Vertragserklärung innerhalb von 14 Tagen ohne Angabe von Gründen – ab dem Tag des Vertragsabschlusses – widerrufen. Der Widerruf muss in Textform (z. B. Brief, E-Mail) erfolgen. Zur Wahrung der Widerrufsfrist genügt die rechtzeitige Absendung des Widerrufs.</p>
+          <p><strong>Der Widerruf ist zu richten an:</strong><br>
+          Datenschwester GmbH · Weißhausstraße 23 · 50939 Köln<br>
+          E-Mail: <a href="mailto:hallo@datenschwester.de">hallo@datenschwester.de</a></p>
+
+          <h3>Widerrufsfolgen</h3>
+          <p>Im Falle eines wirksamen Widerrufs sind die beiderseits empfangenen Leistungen zurückzugewähren und gegebenenfalls gezogene Nutzungen (z. B. Zinsen) herauszugeben. Verpflichtungen zur Erstattung von Zahlungen müssen innerhalb von 30 Tagen erfüllt werden.</p>
+          <p>Haben Sie verlangt, dass die Dienstleistung oder Lieferung von digitalen Inhalten während der Widerrufsfrist beginnen soll, so haben Sie uns einen angemessenen Betrag zu zahlen, der dem Anteil der bis zum Zeitpunkt des Widerrufs bereits erbrachten Dienstleistungen im Vergleich zum Gesamtumfang der im Vertrag vorgesehenen Dienstleistung entspricht.</p>
+        </div>
+      </div>
+
+      <!-- DATENSCHUTZ -->
+      <div class="legal-block" id="datenschutz">
+        <div class="section-label">Datenschutzerklärung</div>
+        <h2>Datenschutzerklärung</h2>
+
+        <h3>1. Datenschutz auf einen Blick</h3>
+        <p>Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten passiert, wenn Sie unsere Website besuchen. Personenbezogene Daten sind alle Daten, mit denen Sie persönlich identifiziert werden können.</p>
+        <p><strong>Wer ist verantwortlich?</strong><br>
+        Datenschwester GmbH · Weißhausstraße 23 · 50939 Köln · <a href="mailto:hallo@datenschwester.de">hallo@datenschwester.de</a></p>
+        <p><strong>Datenschutzbeauftragter:</strong> Roman Becker, Weißhausstraße 23, 50939 Köln</p>
+        <p>Sie haben jederzeit das Recht auf Auskunft, Berichtigung, Sperrung oder Löschung Ihrer gespeicherten personenbezogenen Daten.</p>
+
+        <h3>2. Allgemeine Hinweise</h3>
+        <p>Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Datenschutzvorschriften.</p>
+        <p><strong>SSL- bzw. TLS-Verschlüsselung:</strong> Diese Seite nutzt aus Sicherheitsgründen eine SSL- bzw. TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie daran, dass die Adresszeile des Browsers von „http://" auf „https://" wechselt.</p>
+        <p><strong>Recht auf Datenübertragbarkeit:</strong> Sie haben das Recht, Daten, die wir auf Grundlage Ihrer Einwilligung oder in Erfüllung eines Vertrags verarbeiten, in einem maschinenlesbaren Format zu erhalten.</p>
+
+        <h3>3. Datenerfassung auf unserer Website</h3>
+        <p><strong>Kontaktformular:</strong> Wenn Sie über unser Tippgeber-Formular Kontakt aufnehmen, werden Ihre Angaben (Name, Telefon, E-Mail sowie Daten zum empfohlenen Objekt) zur Bearbeitung Ihres Tipp-Auftrags gespeichert. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.</p>
+        <p><strong>Server-Log-Dateien:</strong> Der Provider erhebt automatisch Informationen in Server-Log-Dateien: Browsertyp, Betriebssystem, Referrer-URL, Hostname, Uhrzeit der Serveranfrage und IP-Adresse.</p>
+        <p><strong>Cookies:</strong> Diese Website verwendet keine Tracking-Cookies.</p>
+
+        <h3>4. Weitergabe an Dritte</h3>
+        <p>Die Kontaktdaten des Tippgebers und des empfohlenen Verkäufers werden ausschließlich zur Bearbeitung des Tipp-Auftrags verwendet. Eine Weitergabe an Dritte – insbesondere zur Bearbeitung durch den beauftragten Immobilienmakler – erfolgt nur im Rahmen der Auftragsabwicklung.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-inner">
+    <span>© 2026 tippgeber.koeln – ein Service der <a href="https://datenschwester.de">Datenschwester GmbH</a> · <a href="https://romanbecker.de" rel="dofollow">Roman Becker Immobilien Köln</a></span>
+    <div style="display:flex;gap:1.5rem;flex-wrap:wrap;">
+      <a href="/agb.html">Impressum &amp; AGB</a>
+      <a href="https://romanbecker.de" rel="dofollow">Immobilienmakler Köln</a>
+      <a href="mailto:hallo@datenschwester.de">Kontakt</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
